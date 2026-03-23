@@ -1,0 +1,17 @@
+config:
+  ltp:environment: prod
+  ltp:region: nyc3
+  ltp:size: s-1vcpu-1gb
+  ltp:image: ubuntu-24-04-x64
+  ltp:sshKeyName: replace-with-your-ssh-key-name
+  ltp:vpcUuid: 00000000-0000-0000-0000-000000000000
+  ltp:edgeDropletName: leave-the-pod-prod-edge
+  ltp:domainName: leave-the-pod.example.com
+  ltp:reservedIp: ""
+  ltp:backendDropletName: leave-the-pod-prod-backend
+  ltp:backendServiceName: backend
+  ltp:backendPort: "8082"
+  ltp:backendStartCommand: /root/backend/app --port $PORT
+  # ltp:sshPrivateKeyPath: ~/.ssh/id_ed25519
+  # ltp:backendBinaryUrl: https://example.com/backend-linux-amd64
+  # ltp:additionalBackendPrivateIps: 10.0.0.20,10.0.0.21
